@@ -1,97 +1,44 @@
 <div align="center">
 
-# ¡Hola, soy Angel Iraheta! 👋
+# Hola, soy Angel Iraheta 👋
 
-**Ingeniero de Sistemas Informaticos en formación | Apasionado por la innovación y el desarrollo de software**
+### Ingeniero de Sistemas Informáticos · Desarrollador de Software
 
-*"Construyendo soluciones que transforman el mundo, un proyecto a la vez."*
+Desarrollo aplicaciones web y disfruto convertir problemas reales en soluciones que funcionan.
 
-</div>
-
----
-
-## 👨‍💻 Sobre Mí
-
-Soy un estudiante de Ingeniería de Sistemas Informáticos con una gran pasión por el desarrollo de software y las tecnologías emergentes. Me encanta resolver problemas, aprender nuevas tecnologías y colaborar en proyectos innovadores. Siempre estoy buscando oportunidades para crecer profesionalmente y contribuir al mundo de la tecnología.
-
----
-
-## 🚀 Habilidades Técnicas
-
-<div align="center">
-
-### **Lenguajes de Programación**
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-
-### **Frameworks y Librerías**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-
-### **Bases de Datos**
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-
-
-### **Herramientas y Tecnologías**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/angel-iraheta/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:angelsanchezafis@gmail.com)
 
 </div>
 
 ---
 
-## 📊 Estadísticas de GitHub
+## 👨‍💻 Sobre mí
+
+- 🎓 Ingeniero de Sistemas Informáticos
+- 💻 Enfocado en desarrollo web: **PHP, JavaScript y MySQL**
+- 🌱 Siempre aprendiendo nuevas tecnologías
+- 🤝 Abierto a oportunidades y colaboraciones
+
+## 🛠️ Stack
+
+| Área | Tecnologías |
+|---|---|
+| **Lenguajes** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
+| **Web y backend** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) |
+| **Bases de datos** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white) |
+| **Herramientas** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
+
+## 🚀 Proyectos destacados
+
+| Proyecto | Descripción | Tecnologías |
+|---|---|---|
+| [**Método Hamming**](https://github.com/AngeLSanchez210/Metodo-Hamming) | Detección y corrección de errores con el algoritmo de Hamming | C# |
+| [**Sakura's Bookstore**](https://github.com/Isaac684/SakurasBookstore) | Sistema de gestión para una librería | HTML, CSS, JS, PHP |
+| [**Pokédex**](https://github.com/Isaac684/TPI_Pokedex) | Consulta la primera generación de Pokémon mediante PokéAPI | Web, API REST |
+
+## 📊 Actividad en GitHub
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=AngeLSanchez210&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AngeLSanchez210&layout=compact&langs_count=8&theme=radical"/>
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=AngeLSanchez210&theme=radical"/>
-</div>
-
----
-
-## 🌟 Proyectos Destacados
-
-<div align="center">
-
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=AngeLSanchez210&repo=Metodo-Hamming&theme=radical)](https://github.com/AngeLSanchez210/Metodo-Hamming)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=Isaac684&repo=SakurasBookstore&theme=radical)](https://github.com/Isaac684/SakurasBookstore)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=Isaac684&repo=TPI_Pokedex&theme=radical)](https://github.com/Isaac684/TPI_Pokedex)
-
-</div>
-
-### **Detalles de Proyectos**
-- **Método-Hamming**: Implementación del algoritmo de detección y corrección de errores de Hamming en C#.
-- **Libreria-Sakura**: Sistema de gestión de librería con frontend en HTML/CSS/JS y backend en PHP.
-- **Pokedex**: Aplicación web que consume la PokeAPI para mostrar información de la primera generación de Pokémon.
-
-
-
-
-
-## 📫 ¡Conéctate Conmigo!
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/angel-iraheta/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:angelsanchezafis@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AngeLSanchez210)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/tu_usuario)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://tu-portfolio.com)
-
-</div>
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=AngeLSanchez210&color=blue&style=flat-square&label=Visitas+al+Perfil" alt="Visitas al Perfil"/>
-  
-  ### ¡Gracias por visitar mi perfil! Espero que te haya gustado 😄
+  <img height="170" src="https://streak-stats.demolab.com/?user=AngeLSanchez210&theme=tokyonight&hide_border=true&locale=es" alt="Racha de contribuciones"/>
 </div>
